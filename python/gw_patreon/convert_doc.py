@@ -16,7 +16,7 @@ class TeaDoctorNameConverter(BaseNameConverter):
         r"茶博士怪論\s+"
         r"(?P<year>\d{4})-(?P<month>\d{2})-(?P<day>\d{2})\s+"
         r"第(?P<episode>\d+)集[\s_\\]*"
-        r"Part\s*(?P<part>\d+)\s+mp3聲音檔案\.mp3",
+        r"Part\s*(?P<part>\d+)\s+mp3聲音檔案?\.mp3",
         re.IGNORECASE,
     )
 

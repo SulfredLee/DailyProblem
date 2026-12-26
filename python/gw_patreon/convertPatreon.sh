@@ -7,7 +7,7 @@ dry_run="True"
 
 function PrintHelp {
     echo "Usage:"
-    echo "\$ $0 --real-run --audio_path <your path> --py_script_path <python script path>"
+    echo "\$ $0 --real_run --audio_path <your path> --py_script_path <python script path>"
 }
 
 # handle input arguments

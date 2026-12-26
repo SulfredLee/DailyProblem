@@ -16,13 +16,13 @@ class ScienceFrontierNameConverter(BaseNameConverter):
         r"科學新知\s+"
         r"(?P<year>\d{4})-(?P<month>\d{2})-(?P<day>\d{2})\s+"
         r"Part\s*(?P<part>\d+)_\s+"
-        r"(?P<title>.+?)mp3聲音檔案\.mp3",
+        r"(?P<title>.+?)mp3聲音檔案?\.mp3",
         re.IGNORECASE,
     )
     MEMOIR_PATTERN = re.compile(
         r"科學新知\s+"
         r"(?P<year>\d{4})-(?P<month>\d{2})-(?P<day>\d{2})\s+"
-        r"科學回憶錄：(?P<title>.+?)mp3聲音檔案\.mp3",
+        r"科學回憶錄：(?P<title>.+?)mp3聲音檔案?\.mp3",
         re.IGNORECASE,
     )
 
